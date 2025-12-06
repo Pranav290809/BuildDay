@@ -1,0 +1,35 @@
+* {
+    margin: 5px;
+    padding: 5px;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+    background-color: bisque;
+    display: flex;
+    justify-content: center;
+    
+}
+
+.emoji{
+    font-size: 50px;
+}
+
+.play{
+    background-color: burlywood;
+    height: 60px;
+    width: 60px;
+    border-radius: 40%;   
+}
+
+.mute{
+    background-color: burlywood;
+    display: flex;
+    flex-direction: left;
+    border-radius: 30%;
+}
+
+
+
+  
